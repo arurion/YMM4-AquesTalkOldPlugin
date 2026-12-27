@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<UseWPF>true</UseWPF>
+		<EnableWindowsTargeting>true</EnableWindowsTargeting>
+		<AssemblyName>AquesTalkOldPlugin</AssemblyName>
+		<RootNamespace>AquesTalkOldPlugin</RootNamespace>
+		<!-- YMM4フォルダのパス。環境変数 YMM4DirPath で上書き可能 -->
+		<YMM4DirPath Condition="'$(YMM4DirPath)'==''">..\..\refs\</YMM4DirPath>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="YukkuriMovieMaker.Plugin">
+			<HintPath>$(YMM4DirPath)YukkuriMovieMaker.Plugin.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="YukkuriMovieMaker.Controls">
+			<HintPath>$(YMM4DirPath)YukkuriMovieMaker.Controls.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+	</ItemGroup>
+
+</Project>
