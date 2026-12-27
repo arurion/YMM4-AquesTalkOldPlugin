@@ -1,5 +1,7 @@
 # YMM4 AquesTalk旧版プラグイン
 
+![cover](docs/images/banner.png)
+
 旧ライセンス版AquesTalk（2011年1月以前に公開されたDLL）を、ゆっくりMovieMaker4 Liteで使えるようにする音声合成プラグインです。
 
 YMM4はv4.2.0.0で旧AquesTalkからAquesTalk1へ切り替わり、営利利用には使用ライセンスの購入が必要になりました。本プラグインは、旧規定の範囲で配布できる旧版DLLを、YMM4 Liteへ連携プラグインとして追加するものです。
